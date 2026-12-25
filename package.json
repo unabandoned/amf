@@ -7,9 +7,7 @@
   "types": "dist/index.d.ts",
   "files": [
     "dist",
-    "dist.esm",
-    "src",
-    "!src/**/*.test.ts"
+    "dist.esm"
   ],
   "keywords": [
     "actionscript",
