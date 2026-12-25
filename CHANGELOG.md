@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.9](https://github.com/unabandoned/amf/compare/amf-v0.0.8...amf-v0.0.9) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#24](https://github.com/unabandoned/amf/issues/24)) ([d4023d5](https://github.com/unabandoned/amf/commit/d4023d552f64f84d93849967c25a29398c068db0))
+
 ## [0.0.8](https://github.com/unabandoned/amf/compare/amf-v0.0.7...amf-v0.0.8) (2026-10-08)
 
 

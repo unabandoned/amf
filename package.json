@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/amf",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "description": "Action Message Format (AMF0/3)",
   "main": "dist/index.js",
   "module": "dist.esm/index.js",
