@@ -2,7 +2,6 @@
   "compilerOptions": {
     "strict": false,
     "declaration": true,
-    "sourceMap": true,
     "module": "CommonJS",
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true,
